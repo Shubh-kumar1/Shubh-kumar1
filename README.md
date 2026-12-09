@@ -1,91 +1,82 @@
-<!-- To reuse this profile, replace Shubh-kumar1 in the URLs and update the three Contact links. -->
 <div align="center">
 
-<h1>Hi, I’m Shubham.</h1>
-<p><strong>I build Python APIs for live maps and search assistants.</strong></p>
-<p><a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp; <a href="#featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
+<h1>Hi, I'm Shubham.</h1>
+<p><strong>Building backend systems and practical applications with Python, Java and AI.</strong></p>
+<p><a href="https://www.linkedin.com/in/shubham-kumar-87bb8b357/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/Shubh_kumar01/">LeetCode</a> &nbsp;·&nbsp; <a href="mailto:shubhamraj9493@gmail.com">Email</a></p>
 
 </div>
 
 ## About me
 
-I work on backend engineering and applied machine learning. My favorite part is connecting a model to information people can act on, whether that’s an available cricket session or a flood report arriving on a map.
+```toml
+[shubham]
+name     = "Shubham Kumar"
+focus    = ["backend engineering", "software development", "applied AI"]
+toolkit  = ["Java", "Python", "FastAPI", "PostgreSQL", "Docker"]
+learning = "Spring Framework and Spring Boot"
+```
 
-**Open to** internships and early-career backend or applied ML roles.
+I'm studying Computer Science and Engineering (AI & ML) at G. L. Bajaj Institute of Technology and Management, graduating in 2027. I like following a request through the whole system, from the first API call to the database write or the update that reaches someone's screen.
 
-<a id="tech-stack"></a>
+**Open to** software engineering internships and early-career Java or Python backend roles.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,spring,pytorch,react,postgres,redis,mongodb,kafka,docker,aws,git,vite&amp;perline=8&amp;theme=dark">
-    <img width="440" alt="Languages: Python, Java, JavaScript. Backend: FastAPI, Flask, Spring. ML and frontend: PyTorch, React. Data and tools: PostgreSQL, Redis, MongoDB, Kafka, Docker, AWS, Git, Vite." src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,spring,pytorch,react,postgres,redis,mongodb,kafka,docker,aws,git,vite&amp;perline=8&amp;theme=light">
-  </picture>
-</p>
-<p align="center">
-  <img alt="FAISS" src="https://img.shields.io/badge/FAISS-30363d?style=flat-square">
-  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-30363d?style=flat-square">
-  <img alt="Transformers" src="https://img.shields.io/badge/Transformers-30363d?style=flat-square">
-  <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-30363d?style=flat-square">
-  <img alt="MapLibre" src="https://img.shields.io/badge/MapLibre-30363d?style=flat-square">
-</p>
-
-<a id="featured-projects"></a>
-
-## 🚀 Featured Projects
+<div align="center">
 
 <table>
-<tr><th align="left">Project</th><th align="left">What it does</th></tr>
-<tr>
-<td valign="top"><strong><a href="https://github.com/Shubh-kumar1/Cricket-connect-fastapi">Cricket Connect</a></strong></td>
-<td><strong>Find a sports session and ask about the venue.</strong>
-<ul><li>Look up current sessions and venues in PostgreSQL.</li><li>Retrieve guide passages with FAISS so players can follow each answer back to its source.</li></ul>
-<img alt="Python · FastAPI · PostgreSQL · FAISS" src="https://img.shields.io/badge/Python%20%C2%B7%20FastAPI%20%C2%B7%20PostgreSQL%20%C2%B7%20FAISS-345567?style=flat-square">
-</td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="https://github.com/Shubh-kumar1/BLUE-SIGNAL">BlueSignal</a></strong></td>
-<td><strong>See where urgent flood reports are clustering.</strong>
-<ul><li>Classify reports from residents using their photos and location data.</li><li>Stream new reports to a live map using server-sent events.</li></ul>
-<img alt="FastAPI · PyTorch · React · MapLibre" src="https://img.shields.io/badge/FastAPI%20%C2%B7%20PyTorch%20%C2%B7%20React%20%C2%B7%20MapLibre-345567?style=flat-square">
-</td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="https://github.com/Shubh-kumar1/EarthQuakeMapping">EarthQuakeMapping</a></strong></td>
-<td><strong>Explore the geographic distribution of earthquakes.</strong>
-<ul><li>Plot earthquake records with a Java mapping API.</li><li>Compare event locations across regions on the same map.</li></ul>
-<img alt="Java" src="https://img.shields.io/badge/Java-345567?style=flat-square">
-</td>
-</tr>
+<tr><td align="center"><strong>Languages</strong><br><br><img src="https://skillicons.dev/icons?i=java,python,js&amp;theme=dark" height="38" alt="Java, Python, JavaScript"></td><td align="center"><strong>Backend</strong><br><br><img src="https://skillicons.dev/icons?i=spring,fastapi&amp;theme=dark" height="38" alt="Spring Boot, FastAPI"></td><td align="center"><strong>Frontend</strong><br><br><img src="https://skillicons.dev/icons?i=react,vite&amp;theme=dark" height="38" alt="React, Vite"></td></tr>
+<tr><td align="center"><strong>Data & caching</strong><br><br><img src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" height="38" alt="PostgreSQL, Redis"></td><td align="center"><strong>Applied AI</strong><br><br><img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" height="38" alt="PyTorch, scikit-learn"></td><td align="center"><strong>Developer tools</strong><br><br><img src="https://skillicons.dev/icons?i=git,github,docker&amp;theme=dark" height="38" alt="Git, GitHub, Docker"></td></tr>
 </table>
 
-<!-- Optional measured results: Cricket Connect retrieved the expected guide in the top three for [X] of [X] labeled questions. BlueSignal report-to-map latency was [X] seconds at p95 over [X] reports. -->
+![FAISS](https://img.shields.io/badge/FAISS-333C48?style=flat-square) ![DistilBERT](https://img.shields.io/badge/DistilBERT-333C48?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-333C48?style=flat-square) ![MapLibre](https://img.shields.io/badge/MapLibre-333C48?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-333C48?style=flat-square) ![SSE](https://img.shields.io/badge/SSE-333C48?style=flat-square)
 
-## Currently working on / learning
+</div>
 
-- **Building** search assistants that combine live records with answers from project guides.
-- **Learning** how to measure retrieval quality and trace the time between a backend event and a visible map update.
+**Currently learning** Spring Boot through [GateKeeper](https://github.com/Shubh-kumar1/gatekeeper-api-gateway), where I’m working with tenant routes, Kafka configuration updates and Redis rate limits.
+
+<details>
+<summary>More technologies I'm familiar with</summary>
+
+- **Languages and frontend** · C, C++, TypeScript, HTML and CSS
+- **Web and storage** · Flask, Node.js, Express, WebSockets, MySQL, SQLite and MongoDB
+- **Data and tools** · pandas, Matplotlib, LangChain, LangGraph, RDKit, Nginx and Postman
+
+</details>
+
+## 🚀 Selected projects
+
+### [Cricket Connect](https://github.com/Shubh-kumar1/Cricket-connect-fastapi)
+
+**Find a cricket session, check the venue and book a place.** I built FastAPI routes for venues, sessions and bookings, with PostgreSQL behind the service layer. The assistant combines current listings with guides retrieved through FAISS, so players can follow an answer back to its source.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-333C48?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333C48?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-333C48?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-333C48?style=flat-square)
+
+[Try Cricket Connect](https://cricket-connect-fastapi.vercel.app/) · [Explore the API routes](https://github.com/Shubh-kumar1/Cricket-connect-fastapi/tree/main/app/routers)
+
+---
+
+### [BlueSignal](https://github.com/Shubh-kumar1/BLUE-SIGNAL)
+
+**Turn a resident's flood report into a mapped alert.** I led backend development on a four-person team. We integrated DistilBERT for report text and CLIP for images, stored structured results, and streamed updates to a MapLibre dashboard so responders could see where incidents were clustering.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-333C48?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-333C48?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333C48?style=flat-square) ![SSE](https://img.shields.io/badge/SSE-333C48?style=flat-square) ![MapLibre](https://img.shields.io/badge/MapLibre-333C48?style=flat-square)
+
+[Open the dashboard](https://blue-signal.vercel.app/) · [Explore the backend services](https://github.com/Shubh-kumar1/BLUE-SIGNAL/tree/main/backend/app/services)
+
+---
+
+### [EarthQuakeMapping](https://github.com/Shubh-kumar1/EarthQuakeMapping)
+
+**Explore earthquake locations and compare their magnitudes.** I worked with Java marker classes to represent land and ocean events, sorted earthquakes by strength and mapped them alongside cities.
+
+![Java](https://img.shields.io/badge/Java-333C48?style=flat-square) ![Processing](https://img.shields.io/badge/Processing-333C48?style=flat-square) ![Unfolding Maps](https://img.shields.io/badge/Unfolding%20Maps-333C48?style=flat-square)
+
+[Explore the map implementation](https://github.com/Shubh-kumar1/EarthQuakeMapping/blob/main/src/module6/EarthquakeCityMap.java)
 
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Shubh-kumar1&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=github_dark">
-  <img alt="GitHub activity for Shubham" src="https://github-readme-stats.vercel.app/api?username=Shubh-kumar1&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shubh-kumar1/Shubh-kumar1/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution calendar for Shubham Kumar" src="https://raw.githubusercontent.com/Shubh-kumar1/Shubh-kumar1/output/github-contribution-grid-snake.svg">
 </picture>
-
-<details>
-<summary>Language breakdown</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubh-kumar1&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark">
-  <img alt="Languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubh-kumar1&amp;layout=compact&amp;hide_border=true&amp;theme=default">
-</picture>
-
-</details>
-
-[View my contribution graph](https://github.com/Shubh-kumar1#js-contribution-activity)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/shubham-kumar-87bb8b357/) · [LeetCode](https://leetcode.com/u/Shubh_kumar01/) · [Email](mailto:shubhamraj9493@gmail.com)
