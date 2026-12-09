@@ -1,8 +1,22 @@
-# Shubham Kumar
+<div align="center">
 
-I build Python backends for applications that work with live data. Recent projects include a sports booking assistant that cites its sources and a flood map that updates as reports come in.
+<h1>Hi, I’m Shubham.</h1>
+<p>I build Python APIs for live maps and search assistants.</p>
+<p>
+  <a href="https://www.linkedin.com/in/shubham-kumar-87bb8b357/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/Shubh_kumar01/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="mailto:shubhamraj9493@gmail.com">Email</a>
+</p>
+</div>
 
-[LinkedIn](https://www.linkedin.com/in/shubham-kumar-87bb8b357/) · [Email me](mailto:shubhamraj9493@gmail.com)
+## About me
+
+```toml
+[shubham]
+focus    = ["backend engineering", "applied machine learning"]
+projects = ["Cricket Connect", "BlueSignal", "EarthQuakeMapping"]
+toolkit  = ["Python", "FastAPI", "PostgreSQL", "PyTorch"]
+```
 
 ## Selected projects
 
