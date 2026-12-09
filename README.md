@@ -8,17 +8,11 @@
 
 ## About me
 
-```toml
-[shubham]
-name     = "Shubham Kumar"
-focus    = ["backend engineering", "software development", "applied AI"]
-toolkit  = ["Java", "Python", "FastAPI", "PostgreSQL", "Docker"]
-learning = "Spring Framework and Spring Boot"
-```
+I'm Shubham Kumar, a backend developer working in Java and Python. I enjoy the parts of a system that users rarely see, like how a booking reaches the database, how a gateway enforces a request limit, and how a new flood report reaches a live map. I'm currently building my Spring Boot skills through GateKeeper.
 
-I'm studying Computer Science and Engineering (AI & ML) at G. L. Bajaj Institute of Technology and Management, graduating in 2027. I like following a request through the whole system, from the first API call to the database write or the update that reaches someone's screen.
+**Education** · B.Tech in Computer Science and Engineering (AI & ML), G. L. Bajaj Institute of Technology and Management · Expected 2027
 
-**Open to** software engineering internships and early-career Java or Python backend roles.
+**Open to** · Software engineering internships and early-career Java or Python backend roles.
 
 ## 🛠️ Tech stack
 
@@ -32,8 +26,6 @@ I'm studying Computer Science and Engineering (AI & ML) at G. L. Bajaj Institute
 ![FAISS](https://img.shields.io/badge/FAISS-333C48?style=flat-square) ![DistilBERT](https://img.shields.io/badge/DistilBERT-333C48?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-333C48?style=flat-square) ![MapLibre](https://img.shields.io/badge/MapLibre-333C48?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-333C48?style=flat-square) ![SSE](https://img.shields.io/badge/SSE-333C48?style=flat-square)
 
 </div>
-
-**Currently learning** Spring Boot through [GateKeeper](https://github.com/Shubh-kumar1/gatekeeper-api-gateway), where I’m working with tenant routes, Kafka configuration updates and Redis rate limits.
 
 <details>
 <summary>More technologies I'm familiar with</summary>
@@ -66,17 +58,10 @@ I'm studying Computer Science and Engineering (AI & ML) at G. L. Bajaj Institute
 
 ---
 
-### [EarthQuakeMapping](https://github.com/Shubh-kumar1/EarthQuakeMapping)
+### [GateKeeper API Gateway](https://github.com/Shubh-kumar1/gatekeeper-api-gateway)
 
-**Explore earthquake locations and compare their magnitudes.** I worked with Java marker classes to represent land and ocean events, sorted earthquakes by strength and mapped them alongside cities.
+**Manage tenant routes and enforce per-client request limits.** I built a Spring Boot management service that stores route policies in PostgreSQL. When a policy changes, Kafka notifies the gateway to reload its routes. The gateway matches requests by path and HTTP method and uses Redis to enforce each client's quota.
 
-![Java](https://img.shields.io/badge/Java-333C48?style=flat-square) ![Processing](https://img.shields.io/badge/Processing-333C48?style=flat-square) ![Unfolding Maps](https://img.shields.io/badge/Unfolding%20Maps-333C48?style=flat-square)
+![Java 21](https://img.shields.io/badge/Java%2021-333C48?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-333C48?style=flat-square) ![Kafka](https://img.shields.io/badge/Kafka-333C48?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-333C48?style=flat-square)
 
-[Explore the map implementation](https://github.com/Shubh-kumar1/EarthQuakeMapping/blob/main/src/module6/EarthquakeCityMap.java)
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shubh-kumar1/Shubh-kumar1/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution calendar for Shubham Kumar" src="https://raw.githubusercontent.com/Shubh-kumar1/Shubh-kumar1/output/github-contribution-grid-snake.svg">
-</picture>
+[Try the rate-limit example](https://github.com/Shubh-kumar1/gatekeeper-api-gateway#try-a-route)
